@@ -1,0 +1,13 @@
+1. tensors- data structure like arrays but high dimensional array are tensors
+2. dimension of a tensor - kitne direction mein faila hua hai
+3. rank 0 of tensor - no spreading(scalar), rank 1 - 1 direction mein spreading(vector), rank 2 - 2 direction mein spreading(matrix), rank 3 - 3 direction mein spreading
+4. 0d tensor - example - target predict krna neural network se phir loss nikalna toh voh ek single value hogi na isliye scalar
+5. 1d tensor - vector(arrays) ismein example - word ko neural network se predict krna
+6. 2d tensor - matrix ismein example - b/w image ko neural network se predict krna
+7. 3d tensor - ismein example - single coloured image [128,128,3]
+8. 4d tensor - ismein example - batches of 10 coloured images [10,128,128,3]
+9. 5d tensor - ismein example - batches of 10 coloured videos [10,10,128,128,3]
+10. advantage of tensors - a. efficient mathematical computation using tensors
+11. b. image, audio ,videos can be represneted as tensors
+12. c. tensors can be used to represent data in neural networks
+13. where are tensors used - training data stored in tensors, model weights and biases stored in tensors, matrix multiplication done in tensors, gradients stored in tensors

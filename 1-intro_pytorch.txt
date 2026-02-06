@@ -1,0 +1,14 @@
+1. torch was in 2002 . so development has to be in lua
+2. now lua+python = pytorch
+3. pytorch is a deep learning framework
+4. compatible with numpy, scipy, caffe2, tensorflow, scikit-learn, etc.
+5. computation grapphic is static in tensorflow and torch but dynamic in pytorch due to which debugging was very easy in the pytorch
+6. like for apps, we have to use some library how will we use bcs python,pytorch not allowed? so we will use pytorch then use torchscript to serialize the model to use it in the apps
+7. interoperability with other frameworks like tensorflow, caffe2, etc.
+9. pytorch includes torchvision, torchtext, torchaudio, etc.
+10. pytorch lightning is used for advanced pytorch like keras for tensorflow
+11. core features- efficient tensor computations, gpu acceleration, distributed training, automatic differentiation, etc.
+12. easy to use - pytorch but tensorflow has library tensorflow.js so better production in tensorflow
+13. tensorflowlite is best for mobile development
+14. llms nearby development is best in pytorch but for development , tensorflow is best
+15. meta - pytorch used in facebook, instagram, uber, tesla, openai etc.
